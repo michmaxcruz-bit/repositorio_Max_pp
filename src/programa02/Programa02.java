@@ -25,9 +25,9 @@ public class Programa02 {
         d=sb*0.13;
         sn=sb-d;
         
-        System.out.println("Sueldo bruto: "+sb);
-        System.out.println("Descuento: "+d);
-        System.out.println("Sueldo neto: "+sn);
+        System.out.println("El sueldo bruto del empleado es: "+sb);
+        System.out.println("El descuento del empleado es: "+d);
+        System.out.println("El sueldo neto del empleado es: "+sn);
     }
     
 }
